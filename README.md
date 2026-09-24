@@ -4,7 +4,7 @@ A small, responsive academic homepage built with plain HTML, CSS, and JavaScript
 
 ## Deploy with GitHub Pages
 
-The repository is named `icecat897.github.io`. Publish the `main` branch from the repository root in **Settings → Pages**. The site will be available at <https://icecat897.github.io>.
+The repository is named `weekwu.github.io`. Publish the `main` branch from the repository root in **Settings → Pages**. The site is available at <https://weekwu.github.io>.
 
 ## Local preview
 
